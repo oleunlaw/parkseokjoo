@@ -31,11 +31,11 @@ var CONFIG = {
     gtag('config', CONFIG.GA_ID);
   }
 
-  // 전화·카톡 클릭 이벤트 (GA4 이벤트 이름: click_call / click_kakao)
+  // 전화·카톡·약력 보기 클릭 이벤트 (GA4 이벤트 이름: click_call / click_kakao / click_profile)
   document.addEventListener('click', function (e) {
     var a = e.target.closest('[data-act]');
     if (!a) return;
-    var name = a.getAttribute('data-act') === 'call' ? 'click_call' : 'click_kakao';
+    var name = 'click_' + a.getAttribute('data-act'); // click_call / click_kakao / click_profile(약력 보기)
     if (window.gtag) {
       gtag('event', name, {
         page_type: document.body.getAttribute('data-page') || '',
