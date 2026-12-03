@@ -1,7 +1,7 @@
 /* ===== 여기만 채우면 됩니다 (빈칸이면 시안 상태) ===== */
 var CONFIG = {
   PHONE: '010-3583-4544',  // 모든 [전화하기]·[통화하기] 버튼에 들어감 (하단 대표전화 02-598-4544는 HTML에 따로 적음)
-  KAKAO_URL: 'https://pf.kakao.com/_lVxkmM/chat',  // 카카오톡 채널 채팅 (채널 홈: pf.kakao.com/_lVxkmM)
+  KAKAO_URL: 'https://pf.kakao.com/_vYxceX/chat',  // 카카오톡 채널 채팅 (채널 홈: pf.kakao.com/_vYxceX, 2026-12-03 변경)
   GA_ID: 'G-6QB3PT1PKC'  // GA4 측정 ID (스트림: xn--bh3b3i73jhcz32cxja.com = 성범죄박석주.com)
 };
 /* ================================================== */
